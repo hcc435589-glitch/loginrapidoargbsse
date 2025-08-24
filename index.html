@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medias Elásticas Pro | Máximo Rendimiento Deportivo | Compresión Premium</title>
+    
+    <!-- SEO Meta Tags optimizados para Google Ads -->
+    <meta name="description" content="Medias elásticas de compresión premium para todos los deportes. Mejora tu rendimiento, reduce fatiga muscular y previene lesiones. Envío gratis. ¡Compra ahora!">
+    <meta name="keywords" content="medias elásticas, medias deportivas, compresión muscular, medias running, medias fútbol, medias compresión, equipamiento deportivo">
+    <meta name="author" content="Medias Elásticas Pro">
+    
+    <!-- Open Graph para redes sociales -->
+    <meta property="og:title" content="Medias Elásticas Pro - Máximo Rendimiento Deportivo">
+    <meta property="og:description" content="Medias de compresión premium que mejoran tu rendimiento deportivo. Para running, fútbol, ciclismo y más.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/og-image.jpg">
+    
+    <!-- Google Ads Conversion Tracking -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_MEASUREMENT_ID');
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #000;
+            color: #fff;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #000 0%, #1a1a1a 50%, #000 100%);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, #ff6b35 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, #4ecdc4 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, #45b7d1 0%, transparent 50%);
+            opacity: 0.1;
+            animation: pulse 4s ease-in-out infinite alternate;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 0.1; }
+            100% { opacity: 0.2; }
+        }
+
+        .hero-content {
+            text-align: center;
+            z-index: 10;
+            max-width: 1200px;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: bold;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #ff6b35, #4ecdc4, #45b7d1);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradient 3s ease infinite;
+        }
+
+        @keyframes gradient {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        .hero p {
+            font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+            margin-bottom: 30px;
+            color: #ccc;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 18px 40px;
+            background: linear-gradient(45deg, #ff6b35, #4ecdc4);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(255, 107, 53, 0.3);
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { box-shadow: 0 10px 30px rgba(255, 107, 53, 0.3); }
+            to { box-shadow: 0 15px 40px rgba(255, 107, 53, 0.6); }
+        }
+
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(255, 107, 53, 0.5);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 100px 20px;
+            background: linear-gradient(180deg, #000 0%, #111 100%);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 3rem;
+            margin-bottom: 60px;
+            color: #4ecdc4;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-bottom: 80px;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+            padding: 40px 30px;
+            border-radius: 20px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid #333;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(78, 205, 196, 0.1), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .feature-card:hover::before {
+            left: 100%;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            border-color: #4ecdc4;
+            box-shadow: 0 20px 40px rgba(78, 205, 196, 0.2);
+        }
+
+        .feature-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            color: #ff6b35;
+        }
+
+        .feature-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: #4ecdc4;
+        }
+
+        /* Sports Section */
+        .sports {
+            padding: 100px 20px;
+            background: #111;
+        }
+
+        .sports-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+
+        .sport-item {
+            background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
+            padding: 30px 20px;
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .sport-item:hover {
+            border-color: #ff6b35;
+            transform: scale(1.05);
+            background: linear-gradient(135deg, #ff6b35 0%, #4ecdc4 100%);
+        }
+
+        .sport-emoji {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .sport-item h4 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        /* Benefits Section */
+        .benefits {
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #000 0%, #1a1a1a 100%);
+        }
+
+        .benefits-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .benefit-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 25px;
+            border-radius: 15px;
+            border-left: 4px solid #4ecdc4;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .benefit-item:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateX(10px);
+        }
+
+        .benefit-item h4 {
+            color: #ff6b35;
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 100px 20px;
+            background: #111;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .testimonial {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+            padding: 30px;
+            border-radius: 20px;
+            position: relative;
+            border: 1px solid #333;
+        }
+
+        .testimonial::before {
+            content: '"';
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            font-size: 4rem;
+            color: #4ecdc4;
+            font-family: serif;
+        }
+
+        .testimonial-text {
+            margin-bottom: 20px;
+            font-style: italic;
+            line-height: 1.8;
+        }
+
+        .testimonial-author {
+            color: #ff6b35;
+            font-weight: bold;
+        }
+
+        /* CTA Section */
+        .final-cta {
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #ff6b35 0%, #4ecdc4 100%);
+            text-align: center;
+        }
+
+        .final-cta h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #000;
+        }
+
+        .final-cta p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            color: #000;
+        }
+
+        .price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #000;
+            margin-bottom: 30px;
+        }
+
+        .cta-button-final {
+            display: inline-block;
+            padding: 20px 50px;
+            background: #000;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.3rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .cta-button-final:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Footer */
+        footer {
+            background: #000;
+            padding: 50px 20px;
+            text-align: center;
+            border-top: 1px solid #333;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: #4ecdc4;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-links {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+
+        /* Floating elements */
+        .floating-elements {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .floating-element {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: #4ecdc4;
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .floating-element:nth-child(2) { left: 20%; animation-delay: -2s; }
+        .floating-element:nth-child(3) { left: 40%; animation-delay: -4s; }
+        .floating-element:nth-child(4) { left: 60%; animation-delay: -1s; }
+        .floating-element:nth-child(5) { left: 80%; animation-delay: -3s; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(100vh) scale(0); }
+            50% { transform: translateY(-100px) scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating animated elements -->
+    <div class="floating-elements">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>MEDIAS ELÁSTICAS PRO</h1>
+            <p>Revoluciona tu rendimiento deportivo con la tecnología de compresión más avanzada. Diseñadas para atletas que buscan la excelencia.</p>
+            <a href="#comprar" class="cta-button" onclick="gtag('event', 'click', {'event_category': 'CTA', 'event_label': 'Hero Button'})">COMPRAR AHORA</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">TECNOLOGÍA PREMIUM</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔬</div>
+                    <h3>Compresión Gradual</h3>
+                    <p>Tecnología de compresión científicamente diseñada que mejora la circulación sanguínea y reduce la fatiga muscular hasta en un 40%.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💨</div>
+                    <h3>Tejido Transpirable</h3>
+                    <p>Fibras avanzadas que mantienen tus pies secos y frescos durante toda la actividad deportiva, eliminando la humedad al instante.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Recuperación Rápida</h3>
+                    <p>Acelera tu recuperación muscular post-entrenamiento, reduciendo el dolor y la inflamación para que puedas entrenar más seguido.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sports Section -->
+    <section class="sports">
+        <div class="container">
+            <h2 class="section-title">PERFECTAS PARA TODOS LOS DEPORTES</h2>
+            <div class="sports-grid">
+                <div class="sport-item">
+                    <div class="sport-emoji">🏃‍♂️</div>
+                    <h4>Running</h4>
+                    <p>Máxima comodidad en largas distancias</p>
+                </div>
+                <div class="sport-item">
+                    <div class="sport-emoji">⚽</div>
+                    <h4>Fútbol</h4>
+                    <p>Protección y agilidad en el campo</p>
+                </div>
+                <div class="sport-item">
+                    <div class="sport-emoji">🚴‍♀️</div>
+                    <h4>Ciclismo</h4>
+                    <p>Mejora la circulación en pedaladas largas</p>
+                </div>
+                <div class="sport-item">
+                    <div class="sport-emoji">🏀</div>
+                    <h4>Básquet</h4>
+                    <p>Soporte extra para saltos y movimientos</p>
+                </div>
+                <div class="sport-item">
+                    <div class="sport-emoji">🎾</div>
+                    <h4>Tenis</h4>
+                    <p>Estabilidad en movimientos laterales</p>
+                </div>
+                <div class="sport-item">
+                    <div class="sport-emoji">🏋️‍♂️</div>
+                    <h4>Gym</h4>
+                    <p>Compresión ideal para entrenamientos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <h2 class="section-title">BENEFICIOS COMPROBADOS</h2>
+            <div class="benefits-list">
+                <div class="benefit-item">
+                    <h4>🩸 Mejora la Circulación</h4>
+                    <p>La compresión gradual favorece el retorno venoso, mejorando el flujo sanguíneo y la oxigenación muscular.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>🛡️ Previene Lesiones</h4>
+                    <p>Soporte muscular que reduce el riesgo de calambres, contracturas y lesiones por sobrecarga.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>⚡ Mayor Resistencia</h4>
+                    <p>Menos fatiga muscular significa que puedes entrenar por más tiempo y con mayor intensidad.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>🔄 Recuperación Acelerada</h4>
+                    <p>Reduce el tiempo de recuperación entre entrenamientos hasta en un 50%.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>💪 Mejor Rendimiento</h4>
+                    <p>Músculos más estables y eficientes se traducen en mejor performance deportiva.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>🌡️ Control de Temperatura</h4>
+                    <p>Tejido termorreguladorthat que mantiene la temperatura óptima en cualquier condición.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">LO QUE DICEN NUESTROS ATLETAS</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <p class="testimonial-text">Desde que uso estas medias, mis tiempos de recuperación se redujeron a la mitad. Son increíbles para maratones.</p>
+                    <p class="testimonial-author">- María G., Maratonista Profesional</p>
+                </div>
+                <div class="testimonial">
+                    <p class="testimonial-text">La diferencia se nota desde el primer uso. Mis piernas no se fatigan tan rápido y puedo entrenar más intenso.</p>
+                    <p class="testimonial-author">- Carlos R., Futbolista Semi-Pro</p>
+                </div>
+                <div class="testimonial">
+                    <p class="testimonial-text">Perfectas para el ciclismo de larga distancia. La compresión es ideal y son súper cómodas.</p>
+                    <p class="testimonial-author">- Ana L., Ciclista de Ruta</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta" id="comprar">
+        <div class="container">
+            <h2>¡MEJORA TU RENDIMIENTO HOY!</h2>
+            <p>Oferta especial de lanzamiento - Envío GRATIS a toda Argentina</p>
+            <div class="price">$12.999 <span style="text-decoration: line-through; font-size: 1.5rem; opacity: 0.7;">$19.999</span></div>
+            <a href="#" class="cta-button-final" onclick="gtag('event', 'purchase_intent', {'event_category': 'Ecommerce', 'value': 12999})">PEDIR AHORA - 35% OFF</a>
+            <p style="margin-top: 20px; font-size: 0.9rem; color: #000;">✅ Envío gratis ✅ Garantía 30 días ✅ Pago en cuotas</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#productos">Productos</a>
+                <a href="#beneficios">Beneficios</a>
+                <a href="#testimonios">Testimonios</a>
+                <a href="#contacto">Contacto</a>
+                <a href="#envios">Envíos</a>
+                <a href="#garantia">Garantía</a>
+            </div>
+            <p>&copy; 2024 Medias Elásticas Pro. Todos los derechos reservados.</p>
+            <p>Equipamiento deportivo premium para atletas exigentes</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll animation to elements
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Apply animation to cards
+        document.querySelectorAll('.feature-card, .sport-item, .benefit-item, .testimonial').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+
+        // Track scroll depth for analytics
+        let maxScroll = 0;
+        window.addEventListener('scroll', () => {
+            const scrollPercent = Math.round((window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100);
+            if (scrollPercent > maxScroll) {
+                maxScroll = scrollPercent;
+                if (maxScroll % 25 === 0 && typeof gtag !== 'undefined') {
+                    gtag('event', 'scroll', {
+                        'event_category': 'engagement',
+                        'event_label': `${maxScroll}%`
+                    });
+                }
+            }
+        });
+
+        // Enhanced CTA button interactions
+        document.querySelectorAll('.cta-button, .cta-button-final').forEach(button => {
+            button.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px) scale(1.05)';
+            });
+            
+            button.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+    </script>
+</body>
+</html>
